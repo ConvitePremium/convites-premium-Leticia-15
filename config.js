@@ -89,8 +89,8 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":26.040274311102237,"top":73.12821282445887,"width":47.23002570886582,"height":5.843731969629566} },
-    manual: { mostrarTexto:false, posicao: {"left":29.054620107827475,"top":83.54832909678068,"width":41.87858800918531,"height":6.345230096477161} }
+    presentes: { mostrarTexto:false, posicao: {"left":28.289488069089458,"top":85.6713674095976,"width":42.73162939297125,"height":5.153284945940603} },
+    manual: { mostrarTexto:false, posicao: {"left":29.668044878194888,"top":85.96489806944716,"width":39.83385957468052,"height":4.964336049099236} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -99,10 +99,10 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:28.516778715855363, top:59.890661061961694, width:15.963035699920129, height:8.57238650880756 },
-        map: { left:55.826596631349275, top:60.12075864907507, width:15.611963461541478, height:8.522989476077747 },
-        gift: { left:28.837639763258945, top:73.34357847308002, width:16.091044953075077, height:8.643484137471408 },
-        manual: { left:55.41912501186119, top:73.45866029328671, width:16.29551467651757, height:8.528402317264716 }
+        confirm: { left:26.880989728235555, top:61.386632539791194, width:15.963035699920129, height:8.57238650880756 },
+        map: { left:55.62212690790678, top:61.50165269645299, width:15.611963461541478, height:8.522989476077747 },
+        gift: { left:26.997381052196644, top:75.29984650345045, width:16.091044953075077, height:8.643484137471408 },
+        manual: { left:55.41912501186119, top:74.72449007947841, width:16.29551467651757, height:8.528402317264716 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
